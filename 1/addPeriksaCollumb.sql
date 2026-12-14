@@ -1,0 +1,1 @@
+ALTER TABLE pasien_6571 ADD periksa int;

@@ -1,15 +1,23 @@
 --CREATE DATABASE rumahsakit_6571
---GO
---USE rumahsakit_6571
+USE rumahsakit_6571
+GO
 
 --USE rumahsakit_6571;
---DROP TABLE IF EXISTS resep;
---DROP TABLE IF EXISTS jadwal_dokter;
---DROP TABLE IF EXISTS dokter;
---DROP TABLE IF EXISTS pasien;
---DROP TABLE IF EXISTS obat;
---DROP TABLE IF EXISTS penyakit;
+--DROP TABLE IF EXISTS resep_6571;
+--DROP TABLE IF EXISTS jadwal_dokter_6571;
+--DROP TABLE IF EXISTS dokter_6571;
+--DROP TABLE IF EXISTS pasien_6571;
+--DROP TABLE IF EXISTS obat_6571;
+--DROP TABLE IF EXISTS penyakit_6571;
+--GO
 
+--DELETE FROM resep_6571;
+--DELETE FROM jadwal_dokter_6571;
+--DELETE FROM pasien_6571;
+--DELETE FROM obat_6571;
+--DELETE FROM penyakit_6571;
+--DELETE FROM dokter_6571;
+--GO
 CREATE TABLE dokter_6571 (
     kd_dokter varchar(5) PRIMARY KEY NOT NULL,
     nama varchar(30),
@@ -23,7 +31,8 @@ CREATE TABLE pasien_6571 (
     nama varchar(30),
     gender char(1) CHECK (gender='L' OR gender='P'),
     alamat varchar(30),
-    tanggal_lahir date
+    tanggal_lahir date,
+    periksa int
 );
 
 CREATE TABLE obat_6571 (

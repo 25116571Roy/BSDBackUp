@@ -26,41 +26,41 @@ GO
 ---- 8
 --SELECT * FROM dokter_6571 ORDER BY nama DESC;
 
--- 9
-SELECT * FROM dokter_6571 WHERE gaji BETWEEN 1000000 AND 2500000 ORDER BY gaji ASC;
+---- 9
+--SELECT * FROM dokter_6571 WHERE gaji BETWEEN 1000000 AND 2500000 ORDER BY gaji ASC;
 
----- 10
---SELECT * FROM pasien_6571 WHERE nama LIKE 'R%';
+-- 10
+SELECT * FROM pasien_6571 WHERE nama LIKE 'R%';
 
----- 11. Tampilkan data penyakit yang huruf belakang namanya adalah N
+---- 11
 --SELECT * FROM penyakit_6571 WHERE penyakit LIKE '%N';
 
----- 12. Tampilkan data obat yang mempunyai nama CTM
+---- 12
 --SELECT * FROM obat_6571 WHERE obat = 'CTM';
 
----- 13. Tampilkan data dokter yang mempunyai nama dengan huruf kedua adalah U
+---- 13
 --SELECT * FROM dokter_6571 WHERE nama LIKE '_U%';
 
----- 14. Tampilkan data dokter yang mempunyai alamat yogyakarta atau bandung
+---- 14
 --SELECT * FROM dokter_6571 WHERE alamat IN ('Yogyakarta', 'Bandung');
 
----- 15. Tampilkan data pasien yang mempunyai nama huruf depan R dan huruf Belakang A
+---- 15
 --SELECT * FROM pasien_6571 WHERE nama LIKE 'R%A';
 
----- 16. Tampilkan data pasien yang mempunyai nama huruf depan R atau huruf belakang A
+---- 16
 --SELECT * FROM pasien_6571 WHERE nama LIKE 'R%' OR nama LIKE '%A';
 
----- 17. Tampilkan data pasien yang mempunyai alamat kota Yogyakarta
+---- 17
 --SELECT * FROM pasien_6571 WHERE alamat = 'Yogyakarta';
 
----- 18. Tampilkan tanggal hari ini
+---- 18
 --SELECT GETDATE() AS Tanggal_Hari_Ini;
 
----- 19. Tampilkan nama dokter dengan huruf capital UPPER
+---- 19
 --SELECT UPPER(nama) AS Nama_Dokter FROM dokter_6571;
 
----- 20. Tampilkan nama dokter dengan huruf kecil semua LOWER
+---- 20
 --SELECT LOWER(nama) AS Nama_Dokter FROM dokter_6571;
 
----- 21. Tampilkan berapa jumlah dokter yang ada
+---- 21
 --SELECT COUNT(*) AS Jumlah_Dokter FROM dokter_6571;
