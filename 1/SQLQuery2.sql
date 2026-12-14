@@ -1,0 +1,4 @@
+USE rumahsakit_6571
+GO
+ALTER AUTHORIZATION ON DATABASE :: rumahsakit_6571 TO sa;
+GO
