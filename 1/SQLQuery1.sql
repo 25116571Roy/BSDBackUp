@@ -1,7 +1,6 @@
---CREATE DATABASE rumahsakit_6571
---GO
---USE rumahsakit_6571
 
+USE rumahsakit_6571;
+GO
 --USE rumahsakit_6571;
 --DROP TABLE IF EXISTS resep;
 --DROP TABLE IF EXISTS jadwal_dokter;
