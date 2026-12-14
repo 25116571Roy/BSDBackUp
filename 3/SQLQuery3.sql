@@ -29,7 +29,7 @@ GO
 -- 9
 SELECT * FROM dokter_6571 WHERE gaji BETWEEN 1000000 AND 2500000 ORDER BY gaji ASC;
 
----- 10. Tampilkan data pasien yang huruf depan namanya adalah R
+---- 10
 --SELECT * FROM pasien_6571 WHERE nama LIKE 'R%';
 
 ---- 11. Tampilkan data penyakit yang huruf belakang namanya adalah N
